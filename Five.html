@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Основы CSS</title>
+    <link rel="stylesheet" href="Five.css">
+</head>
+<body>
+    <header id="top">
+        <h1>Основы CSS</h1>
+        <nav>
+            <ul>
+                <li><a href="#styles">Оформление</a></li>
+                <li><a href="#cards">Карточки</a></li>
+                <li><a href="#box-model">Блочная модель</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="styles" class="section-block">
+            <h2>Задача 1 и 2. Подключение CSS и селекторы</h2>
+            <p>
+                На этой странице подключен отдельный CSS-файл. В нем оформлены фон,
+                текст, заголовки, ссылки, отступы и рамки у блоков.
+            </p>
+            <p class="important-text">
+                Также используются разные селекторы: по тегу, по классу, по id,
+                вложенные, групповые и псевдокласс hover.
+            </p>
+            <a class="simple-link" href="#cards">Перейти к карточкам</a>
+        </section>
+
+        <section id="cards" class="section-block">
+            <h2>Задача 3. Три разные карточки</h2>
+
+            <article class="card user-card">
+                <h3>Карточка пользователя</h3>
+                <p>Семён, начинающий GameDev разработчик. Изучает HTML, CSS и C#.</p>
+                <p class="card-detail">Город: Анива</p>
+                <a class="card-button" href="mailto:semen@example.com">Написать</a>
+            </article>
+
+            <article class="card product-card">
+                <h3>Карточка товара</h3>
+                <p>Учебный курс по основам HTML и CSS для начинающих студентов.</p>
+                <p class="card-detail">Цена: 1500 рублей</p>
+                <button class="card-button" type="button">Купить</button>
+            </article>
+
+            <article class="card article-card">
+                <h3>Карточка статьи</h3>
+                <p>Статья рассказывает, зачем нужны классы, id, отступы и рамки.</p>
+                <p class="card-detail">Дата: 1 июня 2026</p>
+                <a class="card-button" href="#box-model">Читать дальше</a>
+            </article>
+        </section>
+
+        <section id="box-model" class="section-block">
+            <h2>Задача 4. Margin, padding, border, width, height</h2>
+            <p>
+                Ниже показаны блоки с разными размерами, внутренними отступами,
+                внешними отступами и рамками.
+            </p>
+
+            <div class="example-box small-box">
+                <h3>Маленький блок</h3>
+                <p>width: 220px, height: 100px, padding: 10px.</p>
+            </div>
+
+            <div class="example-box big-box">
+                <h3>Большой блок</h3>
+                <p>width: 420px, height: 150px, padding: 25px, margin больше.</p>
+            </div>
+
+            <div class="example-box border-box">
+                <h3>Блок с заметной рамкой</h3>
+                <p>У этого блока специально сделана толстая рамка.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="#top">Вернуться наверх</a></p>
+        <p>Учебная работа по CSS.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f7;
+    color: #222222;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 30px;
+    background-color: #26364a;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background-color: #2f76b7;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e5687;
+}
+
+.login-button {
+    background-color: #4d9f50;
+}
+
+.center-section {
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.center-card {
+    width: 360px;
+    padding: 25px;
+    border: 2px solid #c5ccd4;
+    background-color: white;
+    text-align: center;
+}
+
+.page-section {
+    margin: 25px;
+    padding: 20px;
+    border: 1px solid #c5ccd4;
+    background-color: white;
+}
+
+.cards-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.simple-card {
+    width: 190px;
+    padding: 15px;
+    border: 2px solid #7c8da0;
+    background-color: #fafafa;
+}
+
+.team-list {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    width: 180px;
+    padding: 15px;
+    border: 2px solid #9aa8b8;
+    background-color: #fafafa;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.team-card img {
+    width: 120px;
+    height: 120px;
+}
+
+.team-card button {
+    margin-top: auto;
+}
+
+.action-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border: 2px solid #7c8da0;
+}
+
+.action-panel h2 {
+    margin: 0;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.main-button {
+    background-color: #b45f06;
+    font-weight: bold;
+}

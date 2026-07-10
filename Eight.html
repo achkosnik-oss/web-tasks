@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox: компоновка интерфейса</title>
+    <link rel="stylesheet" href="Eight.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">ShopFlex</div>
+        <nav class="main-menu">
+            <a href="#panel">Панель</a>
+            <a href="#product">Товар</a>
+            <a href="#account">Кабинет</a>
+            <a href="#rows">Строки</a>
+        </nav>
+        <form class="header-search" action="#" method="get">
+            <input type="search" name="search" placeholder="Поиск">
+            <button type="submit">Найти</button>
+        </form>
+        <button class="login-button" type="button">Вход</button>
+    </header>
+
+    <main>
+        <section id="panel" class="section-block">
+            <div class="control-panel">
+                <h1>Панель управления</h1>
+                <div class="panel-actions">
+                    <input type="search" placeholder="Поиск по разделу">
+                    <button type="button">Добавить</button>
+                    <button type="button">Экспорт</button>
+                    <button class="main-button" type="button">Сохранить</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="product" class="section-block">
+            <h2>Карточка товара</h2>
+            <article class="product-card">
+                <div class="product-top">
+                    <img src="Images/eight-gamedev-kit.jpg" alt="Изображение товара">
+                    <div>
+                        <h3>Игровой набор разработчика</h3>
+                        <p>Набор материалов для начинающего GameDev разработчика.</p>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <span>Рейтинг: 4.8</span>
+                    <span>В наличии</span>
+                    <span>Код: 1050</span>
+                </div>
+
+                <div class="product-bottom">
+                    <strong class="price">2500 руб.</strong>
+                    <div class="product-buttons">
+                        <button type="button">В корзину</button>
+                        <button type="button">Избранное</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="account" class="section-block">
+            <h2>Личный кабинет</h2>
+            <div class="account-layout">
+                <aside class="sidebar">
+                    <h3>Меню</h3>
+                    <a href="#">Профиль</a>
+                    <a href="#">Заказы</a>
+                    <a href="#">Сообщения</a>
+                    <a href="#">Настройки</a>
+                </aside>
+
+                <div class="account-content">
+                    <div class="content-top">
+                        <h3>Главная</h3>
+                        <button type="button">Обновить</button>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat-box">
+                            <strong>12</strong>
+                            <span>задач</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>5</strong>
+                            <span>заказов</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>3</strong>
+                            <span>сообщения</span>
+                        </div>
+                    </div>
+
+                    <div class="task-list">
+                        <div class="task-row">
+                            <span>Сделать страницу на HTML</span>
+                            <button type="button">Открыть</button>
+                        </div>
+                        <div class="task-row">
+                            <span>Повторить flexbox</span>
+                            <button type="button">Открыть</button>
+                        </div>
+                        <div class="task-row">
+                            <span>Проверить CSS</span>
+                            <button type="button">Открыть</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rows" class="section-block">
+            <h2>Строки интерфейса</h2>
+
+            <div class="interface-row">
+                <div>
+                    <h3>Товар в корзине</h3>
+                    <p>Курс HTML и CSS, 1 штука</p>
+                </div>
+                <div class="row-actions">
+                    <strong>1500 руб.</strong>
+                    <button type="button">Удалить</button>
+                </div>
+            </div>
+
+            <div class="interface-row">
+                <div>
+                    <h3>Пользователь</h3>
+                    <p>Семён, начинающий разработчик</p>
+                </div>
+                <div class="row-actions">
+                    <span>Онлайн</span>
+                    <button type="button">Профиль</button>
+                </div>
+            </div>
+
+            <div class="interface-row">
+                <div>
+                    <h3>Уведомление</h3>
+                    <p>Домашнее задание проверено</p>
+                </div>
+                <div class="row-actions">
+                    <span>Сегодня</span>
+                    <button type="button">Прочитать</button>
+                </div>
+            </div>
+
+            <div class="interface-row">
+                <div>
+                    <h3>Заказ</h3>
+                    <p>Заказ номер 2048</p>
+                </div>
+                <div class="row-actions">
+                    <span>Доставляется</span>
+                    <button type="button">Подробнее</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+

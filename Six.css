@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+header {
+    background-color: #30445c;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 12px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #bbbbbb;
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+}
+
+button {
+    background-color: #2d6fa3;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4f78;
+}
+
+.card-list,
+.catalog-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 260px;
+    min-height: 390px;
+    border: 2px solid #7b8da3;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img,
+.catalog-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h3,
+.catalog-card h3 {
+    min-height: 48px;
+}
+
+.card p,
+.catalog-card p {
+    flex-grow: 1;
+}
+
+.card button,
+.catalog-card button {
+    width: 100%;
+    margin-top: auto;
+}
+
+.display-block {
+    display: block;
+    background-color: #d8ecff;
+    border: 1px solid #2d6fa3;
+    padding: 10px;
+}
+
+.display-inline {
+    display: inline;
+    background-color: #ffe5b4;
+    border: 1px solid #c17c00;
+}
+
+.display-inline-block {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    background-color: #d7f5d0;
+    border: 1px solid #2c7a2c;
+    padding: 10px;
+}
+
+.display-none {
+    display: none;
+}
+
+.overflow-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.overflow-box {
+    width: 180px;
+    height: 100px;
+    padding: 10px;
+    border: 2px solid #555555;
+    background-color: #eeeeee;
+}
+
+.visible-box {
+    overflow: visible;
+}
+
+.hidden-box {
+    overflow: hidden;
+}
+
+.scroll-box {
+    overflow: scroll;
+}
+
+.auto-box {
+    overflow: auto;
+}
+
+.size-example {
+    width: 260px;
+    padding: 30px;
+    border: 10px solid #b35b5b;
+    margin: 20px;
+    background-color: #f7e0e0;
+}
+
+.content-box-example {
+    box-sizing: content-box;
+}
+
+.border-box-example {
+    box-sizing: border-box;
+}
+
+.catalog-card {
+    width: 240px;
+    min-height: 330px;
+    border: 2px solid #777777;
+    padding: 12px;
+    background-color: #fafafa;
+    display: flex;
+    flex-direction: column;
+}

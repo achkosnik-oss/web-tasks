@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid</title>
+    <link rel="stylesheet" href="Nine.css">
+</head>
+<body>
+    <div class="page-grid">
+        <header class="site-header">
+            <h1>Grid</h1>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#home">Главная</a>
+                <a href="#dashboard">Dashboard</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="catalog" class="section-block">
+                <h2>Задача 1. Каталог из 12 карточек</h2>
+                <div class="catalog-grid">
+                    <article class="card"><h3>Товар 1</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 2</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 3</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 4</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 5</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 6</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 7</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 8</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 9</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 10</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 11</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                    <article class="card"><h3>Товар 12</h3><p>Описание товара.</p><button>Подробнее</button></article>
+                </div>
+            </section>
+
+            <section id="gallery" class="section-block">
+                <h2>Задача 2. Фотогалерея</h2>
+                <div class="gallery-grid">
+                    <img src="Images/nine-gallery-city.jpg" alt="Фото 1">
+                    <img src="Images/nine-gallery-mountains.jpg" alt="Фото 2">
+                    <img src="Images/nine-gallery-forest.jpg" alt="Фото 3">
+                    <img src="Images/nine-gallery-sea.jpg" alt="Фото 4">
+                    <img src="Images/nine-gallery-architecture.jpg" alt="Фото 5">
+                    <img src="Images/nine-gallery-night-city.jpg" alt="Фото 6">
+                    <img src="Images/nine-gallery-road.jpg" alt="Фото 7">
+                    <img src="Images/nine-gallery-workspace.jpg" alt="Фото 8">
+                    <img src="Images/nine-gallery-nature.jpg" alt="Фото 9">
+                    <img src="Images/nine-gallery-technology.jpg" alt="Фото 10">
+                </div>
+            </section>
+
+            <section id="home" class="home-grid">
+                <header class="home-header">
+                    <h2>Задача 3. Главная страница</h2>
+                </header>
+
+                <section class="banner">
+                    <h3>Большой баннер</h3>
+                    <p>Здесь может быть главная информация сайта.</p>
+                </section>
+
+                <section class="advantages">
+                    <article><h3>Быстро</h3><p>Сайт работает удобно.</p></article>
+                    <article><h3>Просто</h3><p>Все блоки понятные.</p></article>
+                    <article><h3>Аккуратно</h3><p>Раскладка сделана через grid.</p></article>
+                </section>
+
+                <section class="home-catalog">
+                    <article class="card"><h3>Карточка A</h3><p>Текст карточки.</p><button>Открыть</button></article>
+                    <article class="card"><h3>Карточка B</h3><p>Текст карточки.</p><button>Открыть</button></article>
+                    <article class="card"><h3>Карточка C</h3><p>Текст карточки.</p><button>Открыть</button></article>
+                </section>
+
+                <section class="reviews">
+                    <article><h3>Отзыв 1</h3><p>Мне понравилась структура.</p></article>
+                    <article><h3>Отзыв 2</h3><p>Блоки стоят ровно.</p></article>
+                </section>
+
+                <footer class="home-footer">
+                    <p>Подвал главной страницы</p>
+                </footer>
+            </section>
+
+            <section id="dashboard" class="dashboard-grid">
+                <aside class="dashboard-sidebar">
+                    <h2>Dashboard</h2>
+                    <a href="#">Главная</a>
+                    <a href="#">Отчёты</a>
+                    <a href="#">Пользователи</a>
+                    <a href="#">Настройки</a>
+                </aside>
+
+                <header class="dashboard-top">
+                    <h2>Панель управления</h2>
+                    <button>Обновить</button>
+                </header>
+
+                <section class="stat-grid">
+                    <article class="stat-card"><h3>120</h3><p>посещений</p></article>
+                    <article class="stat-card"><h3>45</h3><p>заказов</p></article>
+                    <article class="stat-card"><h3>18</h3><p>задач</p></article>
+                    <article class="stat-card"><h3>7</h3><p>сообщений</p></article>
+                </section>
+
+                <section class="table-block">
+                    <h3>Таблица</h3>
+                    <table>
+                        <tr><th>Имя</th><th>Статус</th><th>Дата</th></tr>
+                        <tr><td>Семён</td><td>Активен</td><td>01.06.2026</td></tr>
+                        <tr><td>Иван</td><td>Новый</td><td>31.05.2026</td></tr>
+                        <tr><td>Мария</td><td>Активна</td><td>30.05.2026</td></tr>
+                    </table>
+                </section>
+
+                <section class="notice-block">
+                    <h3>Уведомления</h3>
+                    <p>Проверить домашнее задание.</p>
+                    <p>Обновить список задач.</p>
+                </section>
+
+                <section class="chart-block">
+                    <h3>График</h3>
+                    <div class="chart-placeholder">Место для графика</div>
+                </section>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Учебная работа по CSS Grid.</p>
+        </footer>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Семантика и структура страницы</title>
+</head>
+<body>
+    <header id="top">
+        <h1>Семантика и нормальная структура страницы</h1>
+        <nav aria-label="Главная навигация">
+            <ul>
+                <li><a href="#resume">Резюме</a></li>
+                <li><a href="#personal-site">Личный сайт</a></li>
+                <li><a href="#news">Новости</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="resume">
+            <h2>Резюме</h2>
+
+            <article>
+                <h3>Садчиков Семён</h3>
+                <p>Начинающий GameDev разработчик.</p>
+                <img src="Images/depositphotos_35736383-stock-photo-successful-man-thumbs-up.jpg" alt="Фотография Садчикова Семёна" width="200">
+            </article>
+
+            <section id="about">
+                <h3>О себе</h3>
+                <p>Я студент 2 курса. Учусь по специальности автоматизированные системы обработки информации и управления.</p>
+                <p>Мне нравится программирование, разработка игр и работа с новыми технологиями.</p>
+                <p>Хочу развиваться как разработчик и получать больше практического опыта.</p>
+            </section>
+
+            <section>
+                <h3>Навыки</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>SQL</li>
+                    <li>C#</li>
+                    <li>HTML</li>
+                    <li>ООП</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Хобби</h3>
+                <ol>
+                    <li>Разработка игр</li>
+                    <li>Изучение английского языка</li>
+                    <li>Спорт</li>
+                    <li>Изучение новых технологий</li>
+                </ol>
+            </section>
+
+            <section>
+                <h3>Опыт, обучение и проекты</h3>
+                <article id="experience">
+                    <h4>Колледж</h4>
+                    <p>2020-2024. Программирование в компьютерных системах.</p>
+                </article>
+                <article>
+                    <h4>Университет</h4>
+                    <p>2024-н.в. Автоматизированные системы.</p>
+                </article>
+                <article>
+                    <h4>Игра</h4>
+                    <p>2024. Простая игра на C#.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="personal-site">
+            <header>
+                <h2>Личный сайт</h2>
+                <p>Сайт о моём обучении, интересах и проектах.</p>
+                <nav aria-label="Навигация личного сайта">
+                    <ul>
+                        <li><a href="#site-about">Обо мне</a></li>
+                        <li><a href="#site-skills">Навыки</a></li>
+                        <li><a href="#site-projects">Проекты</a></li>
+                        <li><a href="#site-goals">Цели</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <section id="site-about">
+                <h3>Обо мне</h3>
+                <p>Я изучаю программирование и хочу развиваться в направлении разработки игр.</p>
+            </section>
+
+            <section id="site-skills">
+                <h3>Навыки</h3>
+                <p>Работаю с Python, SQL, C#, HTML и принципами объектно-ориентированного программирования.</p>
+            </section>
+
+            <section id="site-projects">
+                <h3>Проекты</h3>
+                <article>
+                    <h4>Проект с картинками</h4>
+                    <p>Учебный проект 2023 года, посвящённый работе с изображениями.</p>
+                </article>
+                <article>
+                    <h4>Простая игра</h4>
+                    <p>Учебная игра на C#, созданная в 2024 году.</p>
+                </article>
+            </section>
+
+            <section id="site-goals">
+                <h3>Цели</h3>
+                <p>Получать больше практического опыта, улучшать навыки программирования и создавать собственные игровые проекты.</p>
+            </section>
+        </section>
+
+        <section id="news">
+            <header>
+                <h2>Новости</h2>
+                <p>Новости о моём обучении и проектах.</p>
+            </header>
+
+            <article>
+                <h3>Началась работа над личным сайтом</h3>
+                <time datetime="2026-05-31">31 мая 2026</time>
+                <p>Страница получила шапку, навигацию, основной блок и смысловые разделы.</p>
+                <a href="#news">Читать дальше о личном сайте</a>
+            </article>
+
+            <article>
+                <h3>Обновлено резюме</h3>
+                <time datetime="2026-05-30">30 мая 2026</time>
+                <p>В резюме добавлены навыки, хобби, опыт обучения и проекты.</p>
+                <a href="#resume">Читать дальше о резюме</a>
+            </article>
+
+            <article>
+                <h3>Добавлен раздел проектов</h3>
+                <time datetime="2026-05-29">29 мая 2026</time>
+                <p>На странице появились статьи о проекте с картинками и простой игре на C#.</p>
+                <a href="#site-projects">Читать дальше о проектах</a>
+            </article>
+
+            <article>
+                <h3>Описаны учебные цели</h3>
+                <time datetime="2026-05-28">28 мая 2026</time>
+                <p>В отдельной секции указаны планы по развитию в программировании и GameDev.</p>
+                <a href="#site-goals">Читать дальше о целях</a>
+            </article>
+
+            <article>
+                <h3>Проверена структура заголовков</h3>
+                <time datetime="2026-05-27">27 мая 2026</time>
+                <p>Заголовки идут последовательно и не перескакивают через уровни без причины.</p>
+                <a href="#top">Читать дальше о структуре страницы</a>
+            </article>
+
+            <article>
+                <h3>Улучшены ссылки и изображения</h3>
+                <time datetime="2026-05-26">26 мая 2026</time>
+                <p>Ссылки получили понятные названия, а изображение содержит описание в атрибуте alt.</p>
+                <a href="#contacts">Читать дальше о контактах</a>
+            </article>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <address>
+                <p>Телефон: <a href="tel:+79963448540">+7 (996) 344-85-40</a></p>
+                <p>Город: Анива</p>
+                <p>Email: <a href="mailto:semen@example.com">semen@example.com</a></p>
+            </address>
+        </section>
+
+        <section>
+            <h2>Полезные ссылки</h2>
+            <ul>
+                <li><a href="https://github.com" target="_blank">Открыть GitHub</a></li>
+                <li><a href="https://www.youtube.com">Открыть YouTube</a></li>
+                <li><a href="https://t.me">Открыть Telegram</a></li>
+                <li><a href="https://developer.mozilla.org/ru/">Открыть справочник MDN Web Docs</a></li>
+                <li><a href="https://htmlbook.ru">Открыть справочник htmlbook.ru</a></li>
+            </ul>
+            <p><a href="#top">Вернуться к началу страницы</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026. Учебная страница Садчикова Семёна.</p>
+    </footer>
+</body>
+</html>

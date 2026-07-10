@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox база</title>
+    <link rel="stylesheet" href="Seven.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">MySite</div>
+        <nav class="menu">
+            <a href="#center">Главная</a>
+            <a href="#cards">Карточки</a>
+            <a href="#team">Команда</a>
+            <a href="#actions">Панель</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <button class="login-button" type="button">Вход</button>
+    </header>
+
+    <main>
+        <section id="center" class="center-section">
+            <div class="center-card">
+                <h1>Flexbox база</h1>
+                <p>Этот блок стоит по центру родительского контейнера по горизонтали и вертикали.</p>
+                <button type="button">Начать</button>
+            </div>
+        </section>
+
+        <section id="cards" class="page-section">
+            <h2>Сетка из 10 карточек</h2>
+            <div class="cards-row">
+                <article class="simple-card">
+                    <h3>Карточка 1</h3>
+                    <p>Пример карточки в flex-контейнере.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 2</h3>
+                    <p>Между карточками есть расстояние.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 3</h3>
+                    <p>Элементы аккуратно переходят на новую строку.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 4</h3>
+                    <p>Ширина карточек одинаковая.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 5</h3>
+                    <p>Контейнер распределяет элементы по строке.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 6</h3>
+                    <p>Flexbox помогает сделать ровную раскладку.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 7</h3>
+                    <p>Карточки не прилипают друг к другу.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 8</h3>
+                    <p>Отступы задаются через gap.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 9</h3>
+                    <p>Все выглядит просто и понятно.</p>
+                </article>
+                <article class="simple-card">
+                    <h3>Карточка 10</h3>
+                    <p>Последняя карточка в сетке.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="team" class="page-section">
+            <h2>Наша команда</h2>
+            <div class="team-list">
+                <article class="team-card">
+                    <img src="Images/depositphotos_41326393-stock-photo-isolated-successful-smiling-young-business.jpg" alt="Фото сотрудника Антона">
+                    <h3>Антон</h3>
+                    <p>Разработчик</p>
+                    <button type="button">Подробнее</button>
+                </article>
+                <article class="team-card">
+                    <img src="Images/images_(1).jpg" alt="Фото сотрудницы Марии">
+                    <h3>Мария</h3>
+                    <p>Дизайнер</p>
+                    <button type="button">Подробнее</button>
+                </article>
+                <article class="team-card">
+                    <img src="Images/depositphotos_44954903-stock-photo-happy-young-guy-in-green.jpg" alt="Фото сотрудника Ивана">
+                    <h3>Иван</h3>
+                    <p>Тестировщик</p>
+                    <button type="button">Подробнее</button>
+                </article>
+                <article class="team-card">
+                    <img src="Images/images.jpg" alt="Фото сотрудницы Ольги">
+                    <h3>Ольга</h3>
+                    <p>Менеджер</p>
+                    <button type="button">Подробнее</button>
+                </article>
+                <article class="team-card">
+                    <img src="Images/depositphotos_78758190-stock-photo-happy-smiling-and-isolated-man.jpg" alt="Фото сотрудника Павла">
+                    <h3>Павел</h3>
+                    <p>Аналитик</p>
+                    <button type="button">Подробнее</button>
+                </article>
+                <article class="team-card">
+                    <img src="Images/images_(1).jpg" alt="Фото сотрудницы Елены">
+                    <h3>Елена</h3>
+                    <p>Куратор</p>
+                    <button type="button">Подробнее</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="actions" class="page-section">
+            <div class="action-panel">
+                <h2>Панель действий</h2>
+                <div class="action-buttons">
+                    <button type="button">Отмена</button>
+                    <button type="button">Черновик</button>
+                    <button class="main-button" type="button">Сохранить</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="page-section">
+            <h2>Контакты</h2>
+            <p>Email: semen@example.com</p>
+        </section>
+    </main>
+</body>
+</html>

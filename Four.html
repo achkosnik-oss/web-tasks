@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Формы</title>
+</head>
+<body>
+    <h1>Формы</h1>
+
+    <h2>Задача 1. Регистрация</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Регистрация</legend>
+
+            <p>
+                <label for="reg-name">Имя:</label>
+                <input type="text" id="reg-name" name="name" required>
+            </p>
+
+            <p>
+                <label for="reg-surname">Фамилия:</label>
+                <input type="text" id="reg-surname" name="surname" required>
+            </p>
+
+            <p>
+                <label for="reg-email">Email:</label>
+                <input type="email" id="reg-email" name="email" required>
+            </p>
+
+            <p>
+                <label for="reg-phone">Телефон:</label>
+                <input type="tel" id="reg-phone" name="phone" required>
+            </p>
+
+            <p>
+                <label for="reg-password">Пароль:</label>
+                <input type="password" id="reg-password" name="password" required>
+            </p>
+
+            <p>
+                <label for="reg-password-repeat">Подтверждение пароля:</label>
+                <input type="password" id="reg-password-repeat" name="password-repeat" required>
+            </p>
+
+            <p>
+                <label for="reg-birthday">Дата рождения:</label>
+                <input type="date" id="reg-birthday" name="birthday" required>
+            </p>
+
+            <p>Пол:</p>
+            <p>
+                <input type="radio" id="reg-male" name="gender" value="male" required>
+                <label for="reg-male">Мужской</label>
+            </p>
+            <p>
+                <input type="radio" id="reg-female" name="gender" value="female">
+                <label for="reg-female">Женский</label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="reg-agree" name="agree" required>
+                <label for="reg-agree">Я согласен на обработку данных</label>
+            </p>
+
+            <p>
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить</button>
+            </p>
+        </fieldset>
+    </form>
+
+    <h2>Задача 2. Фильтр каталога</h2>
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Фильтр каталога</legend>
+
+            <p>
+                <label for="search">Поиск:</label>
+                <input type="search" id="search" name="search" placeholder="Введите запрос">
+            </p>
+
+            <p>
+                <label for="category">Категория:</label>
+                <select id="category" name="category">
+                    <option value="">Любая категория</option>
+                    <option value="games">Игры</option>
+                    <option value="books">Книги</option>
+                    <option value="courses">Курсы</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="sort">Сортировка:</label>
+                <select id="sort" name="sort">
+                    <option value="new">Сначала новые</option>
+                    <option value="cheap">Сначала дешёвые</option>
+                    <option value="expensive">Сначала дорогие</option>
+                    <option value="popular">Сначала популярные</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="price-min">Цена от:</label>
+                <input type="number" id="price-min" name="price-min" min="0">
+            </p>
+
+            <p>
+                <label for="price-max">Цена до:</label>
+                <input type="number" id="price-max" name="price-max" min="0">
+            </p>
+
+            <p>Дополнительно:</p>
+            <p>
+                <input type="checkbox" id="available" name="available">
+                <label for="available">Только в наличии</label>
+            </p>
+            <p>
+                <input type="checkbox" id="discount" name="discount">
+                <label for="discount">Со скидкой</label>
+            </p>
+            <p>
+                <input type="checkbox" id="delivery" name="delivery">
+                <label for="delivery">С доставкой</label>
+            </p>
+
+            <p>Тип:</p>
+            <p>
+                <input type="radio" id="type-all" name="type" value="all" checked>
+                <label for="type-all">Все</label>
+            </p>
+            <p>
+                <input type="radio" id="type-new" name="type" value="new">
+                <label for="type-new">Новые</label>
+            </p>
+            <p>
+                <input type="radio" id="type-used" name="type" value="used">
+                <label for="type-used">Б/у</label>
+            </p>
+
+            <p>
+                <button type="submit">Применить</button>
+                <button type="reset">Сбросить</button>
+            </p>
+        </fieldset>
+    </form>
+
+    <h2>Задача 3. Обратная связь</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Обратная связь</legend>
+
+            <p>
+                <label for="feedback-name">Имя:</label>
+                <input type="text" id="feedback-name" name="feedback-name" required>
+            </p>
+
+            <p>
+                <label for="feedback-email">Email:</label>
+                <input type="email" id="feedback-email" name="feedback-email" required>
+            </p>
+
+            <p>
+                <label for="feedback-topic">Тема:</label>
+                <input type="text" id="feedback-topic" name="feedback-topic" required>
+            </p>
+
+            <p>
+                <label for="feedback-message">Сообщение:</label><br>
+                <textarea id="feedback-message" name="feedback-message" rows="6" cols="40" required></textarea>
+            </p>
+
+            <p>
+                <label for="feedback-priority">Приоритет обращения:</label>
+                <select id="feedback-priority" name="feedback-priority" required>
+                    <option value="">Выберите приоритет</option>
+                    <option value="low">Низкий</option>
+                    <option value="normal">Обычный</option>
+                    <option value="high">Высокий</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="feedback-file">Приложить файл:</label>
+                <input type="file" id="feedback-file" name="feedback-file">
+            </p>
+
+            <p>
+                <button type="submit">Отправить</button>
+            </p>
+        </fieldset>
+    </form>
+
+    <h2>Задача 4. Большая форма</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Личные данные</legend>
+
+            <p>
+                <label for="form-name">Имя:</label>
+                <input type="text" id="form-name" name="form-name" required>
+            </p>
+
+            <p>
+                <label for="form-surname">Фамилия:</label>
+                <input type="text" id="form-surname" name="form-surname" required>
+            </p>
+
+            <p>
+                <label for="form-age">Возраст:</label>
+                <input type="number" id="form-age" name="form-age" min="1" max="120" required>
+            </p>
+
+            <p>
+                <label for="form-birthday">Дата рождения:</label>
+                <input type="date" id="form-birthday" name="form-birthday" required>
+            </p>
+
+            <p>
+                <label for="form-city">Город:</label>
+                <input type="text" id="form-city" name="form-city" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Контакты</legend>
+
+            <p>
+                <label for="form-email">Email:</label>
+                <input type="email" id="form-email" name="form-email" required>
+            </p>
+
+            <p>
+                <label for="form-phone">Телефон:</label>
+                <input type="tel" id="form-phone" name="form-phone" required>
+            </p>
+
+            <p>
+                <label for="form-site">Личный сайт:</label>
+                <input type="url" id="form-site" name="form-site">
+            </p>
+
+            <p>
+                <label for="form-social">Социальная сеть:</label>
+                <input type="url" id="form-social" name="form-social">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Предпочтения</legend>
+
+            <p>
+                <label for="form-direction">Интересующее направление:</label>
+                <select id="form-direction" name="form-direction" required>
+                    <option value="">Выберите направление</option>
+                    <option value="web">Web-разработка</option>
+                    <option value="gamedev">GameDev</option>
+                    <option value="design">Дизайн</option>
+                    <option value="data">Работа с данными</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="form-level">Уровень подготовки:</label>
+                <select id="form-level" name="form-level" required>
+                    <option value="">Выберите уровень</option>
+                    <option value="beginner">Начальный</option>
+                    <option value="middle">Средний</option>
+                    <option value="advanced">Продвинутый</option>
+                </select>
+            </p>
+
+            <p>Формат обучения:</p>
+            <p>
+                <input type="radio" id="online" name="study-format" value="online" required>
+                <label for="online">Онлайн</label>
+            </p>
+            <p>
+                <input type="radio" id="offline" name="study-format" value="offline">
+                <label for="offline">Очно</label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="practice" name="practice">
+                <label for="practice">Хочу больше практики</label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="teamwork" name="teamwork">
+                <label for="teamwork">Интересна командная работа</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Дополнительная информация</legend>
+
+            <p>
+                <label for="form-color">Любимый цвет:</label>
+                <input type="color" id="form-color" name="form-color">
+            </p>
+
+            <p>
+                <label for="form-time">Удобное время:</label>
+                <input type="time" id="form-time" name="form-time">
+            </p>
+
+            <p>
+                <label for="form-file">Прикрепить файл:</label>
+                <input type="file" id="form-file" name="form-file">
+            </p>
+
+            <p>
+                <label for="form-comment">Комментарий:</label><br>
+                <textarea id="form-comment" name="form-comment" rows="6" cols="40"></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" id="form-agree" name="form-agree" required>
+                <label for="form-agree">Я подтверждаю правильность данных</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Отправить анкету</button>
+            <button type="reset">Очистить анкету</button>
+        </p>
+    </form>
+</body>
+</html>

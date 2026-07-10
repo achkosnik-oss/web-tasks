@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Размеры, display и overflow</title>
+    <link rel="stylesheet" href="Six.css">
+</head>
+<body>
+    <header>
+        <h1>Размеры, поток, display, overflow, box-sizing</h1>
+        <nav>
+            <a href="#cards">Карточки</a>
+            <a href="#display">Display</a>
+            <a href="#overflow">Overflow</a>
+            <a href="#box-sizing">Box-sizing</a>
+            <a href="#catalog">Каталог</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cards">
+            <h2>Задача 1. Восемь ровных карточек</h2>
+            <div class="card-list">
+                <article class="card">
+                    <h3>Карточка 1</h3>
+                    <img src="Images/six-study-programming.jpg" alt="Учебная картинка 1">
+                    <p>Это длинный текст карточки. Он нужен для проверки, чтобы карточка не ломалась и кнопка оставалась на месте.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 2 с более длинным заголовком</h3>
+                    <img src="Images/six-study-web-design.jpg" alt="Учебная картинка 2">
+                    <p>В этой карточке текста больше. Даже если описание занимает несколько строк, размеры карточки остаются аккуратными.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 3</h3>
+                    <img src="Images/six-study-code-laptop.jpg" alt="Учебная картинка 3">
+                    <p>Короткий текст.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 4</h3>
+                    <img src="Images/six-study-online-learning.jpg" alt="Учебная картинка 4">
+                    <p>Описание специально длинное, чтобы проверить переполнение и нормальное поведение блока внутри общего ряда карточек.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 5</h3>
+                    <img src="Images/six-study-javascript.jpg" alt="Учебная картинка 5">
+                    <p>Карточка имеет одинаковую ширину с другими карточками.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 6</h3>
+                    <img src="Images/six-study-developer-desk.jpg" alt="Учебная картинка 6">
+                    <p>Если текста много, он просто занимает свое место, но не выталкивает кнопку за пределы карточки.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 7</h3>
+                    <img src="Images/six-study-tech-learning.jpg" alt="Учебная картинка 7">
+                    <p>Еще одна карточка для примера одинаковой сетки.</p>
+                    <button type="button">Открыть</button>
+                </article>
+
+                <article class="card">
+                    <h3>Карточка 8</h3>
+                    <img src="Images/six-study-html-css.jpg" alt="Учебная картинка 8">
+                    <p>Последняя карточка показывает, что вся секция выглядит ровно и не разваливается.</p>
+                    <button type="button">Открыть</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="display">
+            <h2>Задача 2. Display</h2>
+            <p class="display-block">display: block занимает всю строку.</p>
+            <p>
+                <span class="display-inline">display: inline</span>
+                <span class="display-inline">идет в одной строке</span>
+            </p>
+            <p>
+                <span class="display-inline-block">inline-block 1</span>
+                <span class="display-inline-block">inline-block 2</span>
+            </p>
+            <p class="display-none">Этот текст скрыт через display: none.</p>
+            <p>Выше есть скрытый элемент, но на странице он не занимает место.</p>
+        </section>
+
+        <section id="overflow">
+            <h2>Задача 3. Overflow</h2>
+            <div class="overflow-row">
+                <div class="overflow-box visible-box">
+                    <h3>visible</h3>
+                    <p>Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст.</p>
+                </div>
+
+                <div class="overflow-box hidden-box">
+                    <h3>hidden</h3>
+                    <p>Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст.</p>
+                </div>
+
+                <div class="overflow-box scroll-box">
+                    <h3>scroll</h3>
+                    <p>Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст.</p>
+                </div>
+
+                <div class="overflow-box auto-box">
+                    <h3>auto</h3>
+                    <p>Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст. Очень длинный текст.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="box-sizing">
+            <h2>Задача 4. Content-box и border-box</h2>
+            <div class="size-example content-box-example">
+                <h3>content-box</h3>
+                <p>width: 260px, padding и border добавляются сверху.</p>
+            </div>
+
+            <div class="size-example border-box-example">
+                <h3>border-box</h3>
+                <p>width: 260px уже включает padding и border.</p>
+            </div>
+        </section>
+
+        <section id="catalog">
+            <h2>Задача 5. Каталог</h2>
+            <div class="catalog-list">
+                <article class="catalog-card">
+                    <img src="Images/six-product-keyboard.jpg" alt="Клавиатура">
+                    <h3>Клавиатура</h3>
+                    <p>Механическая клавиатура для работы и игр.</p>
+                    <button type="button">Подробнее</button>
+                </article>
+
+                <article class="catalog-card">
+                    <img src="Images/six-product-real-graphics-card.jpg" alt="Видеокарта">
+                    <h3>Видеокарта с длинным названием для проверки раскладки</h3>
+                    <p>Видеокарта для игр, графики и учебных проектов.</p>
+                    <button type="button">Подробнее</button>
+                </article>
+
+                <article class="catalog-card">
+                    <img src="Images/six-product-real-mouse.jpg" alt="Компьютерная мышь">
+                    <h3>Компьютерная мышь</h3>
+                    <p>Удобная компьютерная мышь для работы и игр.</p>
+                    <button type="button">Подробнее</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
+
+
