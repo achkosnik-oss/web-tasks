@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фильтрация и сортировка каталога</title>
+    <link rel="stylesheet" href="DataTask5.css">
+</head>
+<body>
+    <h1>Фильтрация и сортировка каталога</h1>
+
+    <div class="filters">
+        <input id="search-input" type="text" placeholder="Поиск товара">
+
+        <select id="category-select">
+            <option value="all">Все категории</option>
+            <option value="Периферия">Периферия</option>
+            <option value="Техника">Техника</option>
+            <option value="Аксессуары">Аксессуары</option>
+        </select>
+
+        <select id="sort-select">
+            <option value="default">Без сортировки</option>
+            <option value="asc">Сначала дешевые</option>
+            <option value="desc">Сначала дорогие</option>
+        </select>
+    </div>
+
+    <div id="products-container"></div>
+
+    <script src="DataTask5.js"></script>
+</body>
+</html>

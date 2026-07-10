@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фильтр каталога</title>
+    <link rel="stylesheet" href="EventsTask6.css">
+</head>
+<body>
+    <h1>Фильтр каталога</h1>
+
+    <input id="search-input" type="text" placeholder="Поиск">
+
+    <select id="category-select">
+        <option value="all">Все категории</option>
+        <option value="Периферия">Периферия</option>
+        <option value="Техника">Техника</option>
+    </select>
+
+    <select id="sort-select">
+        <option value="default">Без сортировки</option>
+        <option value="asc">Сначала дешевые</option>
+        <option value="desc">Сначала дорогие</option>
+    </select>
+
+    <div id="products-container"></div>
+
+    <script src="EventsTask6.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.order-card {
+    width: 650px;
+    padding: 18px;
+    border: 2px solid #777777;
+    background-color: #f5f5f5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #999999;
+    padding: 8px;
+}
+
+.total {
+    font-weight: bold;
+}

@@ -1,0 +1,15 @@
+﻿table {
+    width: 600px;
+    border-collapse: collapse;
+    background-color: #f5f5f5;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #777777;
+}
+
+th {
+    background-color: #dddddd;
+}

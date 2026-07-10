@@ -1,0 +1,8 @@
+﻿.completed {
+    text-decoration: line-through;
+    color: #777777;
+}
+
+li {
+    margin-bottom: 8px;
+}
